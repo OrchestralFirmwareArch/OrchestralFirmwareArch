@@ -27,6 +27,7 @@
 ## 📂 Featured Projects
 
 🔹**Custom Multi-Controller Embedded Communication and Control Platform for High-Speed Imaging Systems** 
+    
     #!> Designed and implemented a custom LK binary messaging protocol featuring CRC-32 validation, node addressing, request identifiers and command/response processing.
 
     #!> Developed custom firmware functionality for USB bulk communication, command dispatching, SPI master control and bidirectional GPIO handshaking.
@@ -38,6 +39,7 @@
     #!> Integrated a C# WPF host application for device discovery, command transmission, response validation and firmware diagnostics.
 
 🔹**Embedded Imaging Systems — Firmware Analysis, Migration & Application Development**  
+
 #!> Contributed across an imaging platform’s hardware, firmware, and host-software boundaries—from CMOS sensor register configuration and USB bridge firmware analysis to main control microcontroller firmware migration and desktop application development.
 
    #!> Key contributions:
@@ -60,7 +62,7 @@
 Assembled, configured, verified and validated over 1000 retinal scanners from 200+ individual components, following 50+ Work Instructions aligned with IEC 60601-1 and FDA regulatory.  
 Deployed Windows IoT–based software and custom medical applications across 300+ devices using the AOMEI Backupper tool, ensuring system consistency and operational integrity.
 
-🔹 **FreeRTOS labs on PIC32MZ EF board [https://github.com/viettronics868/FreeRTOSonPic32.git]**  
+🔹 **FreeRTOS labs on PIC32MZ EF board** [https://github.com/OrchestralFirmwareArch/FreeRTOSonPic32.git]
 Utilize MPLAB X IDE v6.25 and Compiler Toolchain XC32 to create the labs to help developers to get used to with FreeRTOS Kernel on Curiosity 2.0 PIC32 MZ EF development board.  
 - Implementation of UART communication using DMA and FreeRTOS synchronization mechanisms.  
 - Protected shared DMA buffers with mutexes  
@@ -68,17 +70,17 @@ Utilize MPLAB X IDE v6.25 and Compiler Toolchain XC32 to create the labs to help
 - Demonstrated efficient real-time communication
 - Illustrated Priority Inversion and Priority Inheritance  
 
-🔹 **Robot and C/C++ Development & Embedded Systems[https://github.com/viettronics868/firefighterRobot.git]**  
+🔹 **Robot and C/C++ Development & Embedded Systems**[https://github.com/OrchestralFirmwareArch/firefighterRobot.git]
 
 Build an Arduino-based robot equipped with flame/ultrasonic sensor, Servo/DC motors.
 
-Completed 31+ C programming exercises (Exercism) [https://github.com/viettronics868/C_language.git]
+🔹 **Completed 31+ C programming exercises (Exercism)** [https://github.com/OrchestralFirmwareArch/C_language.git]
 
 Implement memory allocators, explored device drivers
 - Demonstrated differences between static, heap, and stack allocations  
 - Useful for teaching and debugging embedded memory layout  
 
-🔹 **TP-Link Archer C7 v3 Embedded Linux Customization[https://github.com/viettronics868/stock_archerc7v3.git]**  
+🔹 **TP-Link Archer C7 v3 Embedded Linux Customization** [https://github.com/OrchestralFirmwareArch/stock_archerc7v3.git]
 Developed custom firmware projects:
 - Accessed U-Boot,
 - Configured TFTP booting,
@@ -94,12 +96,9 @@ Automated production alignment processes with 8051-based embedded C
 
 ## 📈 Learning Journey
 
-I’m continuously expanding my expertise in Embedded Linux and real-time systems.  
+I’m continuously expanding my expertise in **Multidisciplinary Engineering Approach** and **Embedded Linux** and **real-time imaging systems**.  
 
-Some recent learning projects include:  
-- Practicing FreeRTOS on updating motor's angles and implementing MIPI CSI 2.0  
-- Exploring device driver development under Linux (GPIO, UART)  
-- Building and flashing custom Linux images for embedded hardware  
+  
 
 
 ## 📫 Connect with Me
