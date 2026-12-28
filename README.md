@@ -1,10 +1,10 @@
-# 👋 Ladies and Gentlemen! I'm Nam L.K Pham
+# 👋 Ladies and Gentlemen! I'm Pham, L.K Nam
 
-🔹 Embedded System Developer with hands-on experience in ophthalmic medical device industry (EN ISO 13485:2016, IEC 60601-1, IEC 62304, ISO 14971) and large-scale deployment (300+ retinal scanners with Windows IoT imaging and runtime operation).  
-🔹 Deep expertise in C programming, embedded Linux customization (U-Boot, SquashFS), and low-level system bring-up.  
-🔹 Embedded Linux projects include TFTP bootloader interfaces, partition analysis with binwalk, and firmware repackaging for routers.
-
-🔹 Strong in firmware development, cross-compilation toolchains, and Git version control.
+#!> Embedded Firmware Engineer specializing in multi-processor embedded systems, high-speed camera interfaces, and medical imaging technologies. Hands-on experience in embedded C development, firmware debugging, system integration, and validation across microcontrollers, USB interfaces, image sensors, and host applications.
+#!> Experienced with PIC32 microcontrollers, MPLAB X IDE, XC32, Cypress EZ-USB platforms, and embedded architectures involving ThreadX and custom RTOS environments. Technical work includes firmware toolchain migration, interrupt and DMA architecture analysis, SPI communications, linker and memory configuration, and debugging synchronization and data-integrity issues.
+#!> Strong background in high-speed imaging pipelines, including CMOS sensor configuration, MIPI CSI-2, RAW data formats, USB 3.0 streaming, and C# host-to-device communication. Skilled in analyzing sensor register configurations, frame timing, bandwidth limitations, and cross-processor interactions to diagnose complex system-level problems.
+#!> Complementing firmware engineering with extensive hands-on experience in medical imaging system integration, optical calibration, image-quality validation, and production troubleshooting. Contributed to the configuration, calibration, and validation of 600+ retinal imaging systems in an ISO 13485–regulated environment, providing practical insight into system reliability, manufacturing readiness, and hardware–software interactions.
+#!> Passionate about developing reliable embedded firmware and applying system-level engineering principles to complex imaging and medical-device applications.
 
 ## 🛠️ Skills & Tools
 
