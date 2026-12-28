@@ -12,18 +12,52 @@
 
 ## 🛠️ Skills & Tools
 
-- **Programming Languages:** C, C++, Java  , Assembly (on 8051 series)
-- **Embedded Platforms:** PIC32, Arduino, Archer C7, 8051, TMP87CH38, TDA9351  
-- **Operating Systems:** FreeRTOS , OpenWRT, Ubuntu , Windows , bare-metal
+- **Embedded Firmware Development** (Microchip PIC32, Infineon FX3/CX3, CMOS sensor, Interrupt/DMA Architecture)
+- **System-Level Debugging & Cross-Layer Analysis**
+- **High-Speed Interfaces (MIPI CSI-2, USB 3.0, DMA, SPI)**
+- **Embedded Systems Integration (Sensor → Interface → Controller → Host)**
+- **Programming Languages:** C, C++, c#, Java  , Assembly (on 8051 series)
+- **Embedded Platforms:** PIC32, FX3/CX3, Arduino, Archer C7, 8051, TMP87CH38, TDA9351  
+- **Operating Systems:** ThreadX, FreeRTOS , OpenWRT, Ubuntu , Windows , bare-metal
 - **Circuit Design:** Schematic , Electronic drawing , Circuit Analysis , Troubleshooting , Assembly , Soldering , Testing
-- **Drivers & Peripherals:** U-Boot , TFTP , RS232 , UART, DMA, GPIO, I²C, SPI, Timers, Interrupts  
+- **Drivers & Peripherals:** DMA, SPI, USB3, U-Boot , TFTP , RS232 , UART, GPIO, I²C, Timers, Interrupts  
 - **Debugging & Tools:** GDB, JTAG, MPLAB X, GCC, Git , SquashFS , binwalk
 - **Others:** Retina Photography , Specification Verification Report, Product Validation Report , Memory allocators (O1Heap), synchronization (mutexes, semaphores), software timers , Servo motor control, sensors drivers  
 
 ## 📂 Featured Projects
 
-🔹 **Widefield Retinal Scanner Deployment (300+ Units)**  
-Assembled, configured, verified and validated over 300 retinal scanners from 200+ individual components, following 50+ Work Instructions aligned with IEC 60601-1 and FDA regulatory.  
+🔹**Custom Multi-Controller Embedded Communication and Control Platform for High-Speed Imaging Systems** 
+    #!> Designed and implemented a custom LK binary messaging protocol featuring CRC-32 validation, node addressing, request identifiers and command/response processing.
+
+    #!> Developed custom firmware functionality for USB bulk communication, command dispatching, SPI master control and bidirectional GPIO handshaking.
+
+    #!> Implemented firmware modules for SPI3 peripheral verification, Change Notice interrupt monitoring, hardware abstraction and table-driven command dispatch using C function pointers.
+
+    #!> Established and verified inter-controller communication through incremental hardware bring-up, UART diagnostics, GPIO state machines and regression testing.
+
+    #!> Integrated a C# WPF host application for device discovery, command transmission, response validation and firmware diagnostics.
+
+🔹**Embedded Imaging Systems — Firmware Analysis, Migration & Application Development**  
+#!> Contributed across an imaging platform’s hardware, firmware, and host-software boundaries—from CMOS sensor register configuration and USB bridge firmware analysis to main control microcontroller firmware migration and desktop application development.
+
+   #!> Key contributions:
+
+      >>> Analyzed CMOS sensor configuration and timing parameters to investigate acquisition behavior and frame-rate discrepancies.
+
+      >>> Examined USB bridge firmware and high-speed image transport to assess data flow and bandwidth constraints.
+
+      >>> Worked on firmware migration for the main control microcontroller, tracing existing functionality and subsystem dependencies.
+
+      >>> Developed C#/.NET WPF functionality for hardware interaction, live-image streaming, and engineering diagnostics.
+
+      >>> Implemented and successfully hardware-tested multithreaded acquisition and image processing, supported by image-integrity diagnostics.
+
+      >>> Correlated register settings, firmware behavior, hardware timing, and application observations to investigate issues across subsystem boundaries.
+
+   #!> Technical skills: Embedded C, microcontroller firmware, register-level analysis, USB, MIPI CSI-2, C#, .NET/WPF, multithreading, and hardware/software integration.
+
+🔹**Widefield Retinal Scanner Deployment (1000+ Units)**  
+Assembled, configured, verified and validated over 1000 retinal scanners from 200+ individual components, following 50+ Work Instructions aligned with IEC 60601-1 and FDA regulatory.  
 Deployed Windows IoT–based software and custom medical applications across 300+ devices using the AOMEI Backupper tool, ensuring system consistency and operational integrity.
 
 🔹 **FreeRTOS labs on PIC32MZ EF board [https://github.com/viettronics868/FreeRTOSonPic32.git]**  
